@@ -6,10 +6,10 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-AI-Search-Optimization?style=flat-square&logo=github&color=gold" alt="Stars"/>
-  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-AI-Search-Optimization?style=flat-square&logo=github&color=blue" alt="Forks"/>
-  <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-AI-Search-Optimization?style=flat-square&logo=github&color=green" alt="Issues"/>
-  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-AI-Search-Optimization?style=flat-square&color=orange" alt="License"/>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Ecosystem-Integrations?style=flat-square&logo=github&color=gold" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Ecosystem-Integrations?style=flat-square&logo=github&color=blue" alt="Forks"/>
+  <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Ecosystem-Integrations?style=flat-square&logo=github&color=green" alt="Issues"/>
+  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Ecosystem-Integrations?style=flat-square&color=orange" alt="License"/>
   <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square&logo=github" alt="PRs Welcome"/>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square" /></a>
 </p>
@@ -68,6 +68,7 @@ This repository tracks the modern cloud ecosystem integration landscape across t
 
 Below is a detailed comparison of commercial Cloud Ecosystem Integration platforms, ELT/CDC services, iPaaS engines, and cloud ecosystems with deep partner marketplaces. Platforms are **sorted by size (market cap/valuation/parent scale, descending)**:
 
+
 | Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Ecosystem & Connector Coverage | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
 |:---|:---|:---|:---|:---|:---|
 | **[Databricks](https://databricks.com)** | **$190B Valuation** ($7B+ revenue run-rate; private decacorn) | 🧱 Unified Data Intelligence Platform featuring **Lakeflow Connect** (native SaaS/DB ingestion), Partner Connect, and Delta Sharing. | Native Salesforce, Workday, SQL Server, Postgres, Kafka, dbt, Fivetran & Power BI connectors | **Consumption-based (DBUs)** (Starts at **$0.07–$0.22/DBU** + underlying AWS/Azure/GCP cloud compute) | **Permanent Free Edition / Trial**: Databricks Free Edition for learners + **14-day full enterprise free trial** |
@@ -84,6 +85,7 @@ Below is a detailed comparison of commercial Cloud Ecosystem Integration platfor
 ## 🛠️ Open-Source GitHub Projects
 
 ### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
 
 | Repository | GitHub_Stars | Category | Description |
 |:---|:---|:---|:---|
