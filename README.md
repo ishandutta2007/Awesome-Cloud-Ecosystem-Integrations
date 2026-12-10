@@ -1,5 +1,7 @@
 # Awesome-Cloud-Ecosystem-Integrations
 
+![Awesome Cloud Ecosystem Integrations Banner](assets/banner.svg)
+
 ## Top Cloud Ecosystem Integrations Tools Ecosystem
 
 
@@ -114,7 +116,7 @@ This repository tracks the modern cloud ecosystem integration landscape across t
 
 
 
-> The global Integration Platform-as-a-Service (iPaaS) and Cloud Data Integration market exceeds **$24 billion+** in 2026 and is projected to surpass **$58 billion by 2033** (**14%+ CAGR**), driven by AI agent tool-calling, real-time CDC streaming, and multi-cloud data mesh adoption. Data & streaming giants (**Databricks**, **Snowflake**, **MongoDB Atlas**, **Confluent**) anchor native ecosystem marketplaces, ELT/iPaaS leaders (**Fivetran**, **Workato**, **Zapier**, **Airbyte**, **Stitch**, **Vercel**) bridge SaaS and developer workflows, and open-source tools (**n8n**, `Airbyte`, `Debezium`, `dlt`, `Activepieces`, `Apache Camel`) give teams sovereign control over every connector.
+> The global Integration Platform-as-a-Service (iPaaS) and Cloud Data Integration market exceeds **$24 billion+** in 2026 and is projected to surpass **$58 billion by 2033** (**14%+ CAGR**), driven by AI agent tool-calling, real-time CDC streaming, and multi-cloud data mesh adoption. The sector is **moderately fragmented** rather than winner-take-all: data & streaming giants (**Databricks**, **Snowflake**, **MongoDB Atlas**, **Confluent**) anchor native ecosystem marketplaces, specialized ELT/iPaaS leaders (**Fivetran**, **Workato**, **Zapier**, **Vercel**) bridge SaaS and developer workflows, and open-source tools (**n8n**, `Airbyte`, `Debezium`, `dlt`, `Activepieces`, `Apache Camel`) give teams sovereign control over every connector.
 
 
 
@@ -149,3 +151,49 @@ Below is a detailed comparison of commercial Cloud Ecosystem Integration platfor
 | **[Zapier](https://zapier.com)** | **$5B Valuation** (Profitable automation pioneer; 8,000+ app integrations) | ⚡ No-code workflow automation and AI orchestration platform connecting 8,000+ cloud SaaS applications via triggers, actions, and Tables. | 8,000+ SaaS apps (Slack, HubSpot, Salesforce, Google Workspace, OpenAI, Stripe, Notion) | **$19.99/month** (Professional billed annually for 750 tasks/mo; Team **$69/mo** for 2,000 tasks/mo) | **Permanent Free Tier**: **100 tasks/month** free forever with unlimited two-step Zaps & AI builder |
 
 | **[Vercel](https://vercel.com)** | **$3.25B+ Valuation** ($563M+ raised, Series E unicorn) | ▲ Frontend Cloud & AI SDK platform featuring **Vercel Marketplace** native integrations for databases, auth, observability, and CMS providers. | 1-click native integrations with Neon, Supabase, MongoDB Atlas, Upstash, Sentry, Datadog, Stripe | **$20/user/month** (Pro plan with $20 included usage credit; Enterprise custom-quoted) | **Permanent Free Tier (Hobby)**: Free forever for personal projects with full Marketplace integration access |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category | Description |
+|:---|:---|:---|:---|
+| **[n8n-io/n8n](https://github.com/n8n-io/n8n)** | [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | ⚡ Workflow Automation / iPaaS | Fair-code workflow automation platform with native AI capabilities, 400+ integrations, and visual + code nodes. |
+| **[apache/airflow](https://github.com/apache/airflow)** | [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers) | 🌬️ Data Orchestration | Platform to programmatically author, schedule, and monitor complex cloud data pipelines and workflows. |
+| **[node-red/node-red](https://github.com/node-red/node-red)** | [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers) | 🔌 Low-Code Event Wiring | Browser-based flow editor for wiring together hardware devices, APIs, and online cloud services. |
+| **[prefecthq/prefect](https://github.com/prefecthq/prefect)** | [![GitHub stars](https://img.shields.io/github/stars/prefecthq/prefect?style=social&color=white)](https://github.com/prefecthq/prefect/stargazers) | 🐍 Python Workflow Orchestration | Modern workflow orchestration framework for building, observing, and reacting to resilient data pipelines. |
+| **[airbytehq/airbyte](https://github.com/airbytehq/airbyte)** | [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers) | 🔄 Open-Source ELT | Leading open-source data integration platform with 400+ connectors for syncing APIs, databases, and warehouses. |
+| **[dagster-io/dagster](https://github.com/dagster-io/dagster)** | [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers) | 🧱 Asset-Based Orchestration | Cloud-native data orchestrator designed around software-defined assets, lineage, and observability. |
+| **[debezium/debezium](https://github.com/debezium/debezium)** | [![GitHub stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers) | 📡 Log-Based CDC | Distributed platform that captures row-level database changes in real time and streams them to Kafka and cloud sinks. |
+| **[windmill-labs/windmill](https://github.com/windmill-labs/windmill)** | [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers) | 🌪️ Developer-First iPaaS | Open-source developer platform to turn Python, TypeScript, Go, and SQL scripts into workflows and internal UIs. |
+| **[activepieces/activepieces](https://github.com/activepieces/activepieces)** | [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers) | 🧩 Open-Source Zapier Alternative | Extensible, type-safe no-code business automation and AI workflow builder. |
+| **[apache/seatunnel](https://github.com/apache/seatunnel)** | [![GitHub stars](https://img.shields.io/github/stars/apache/seatunnel?style=social&color=white)](https://github.com/apache/seatunnel/stargazers) | 🌊 Distributed Data Integration | High-performance distributed data integration tool for synchronizing massive batch and streaming datasets. |
+| **[apache/camel](https://github.com/apache/camel)** | [![GitHub stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers) | 🐪 Enterprise Integration Bus | Versatile open-source integration framework implementing Enterprise Integration Patterns across 300+ components. |
+| **[dlt-hub/dlt](https://github.com/dlt-hub/dlt)** | [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers) | 🐍 Pythonic ELT Library | Lightweight open-source Python library for loading data from APIs and databases into warehouses with automatic schemas. |
+| **[meltano/meltano](https://github.com/meltano/meltano)** | [![GitHub stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers) | 🧪 Code-First DataOps ELT | Open-source DataOps platform built around Singer taps/targets, dbt, and Git-backed CI/CD workflows. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=n8n-io/n8n,airbytehq/airbyte,debezium/debezium,dlt-hub/dlt,activepieces/activepieces&type=Date)](https://star-history.com/#n8n-io/n8n&airbytehq/airbyte&debezium/debezium&dlt-hub/dlt&activepieces/activepieces&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Ecosystem Integrations**, **ELT/CDC pipelines**, and **iPaaS automation tools** useful, please consider giving the repository a ⭐ **Star** on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add a new SaaS integration platform or open-source connector repository.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, valuations, and repository star counts are compiled from public sources and may change over time. Always verify current terms on each vendor's official website.
