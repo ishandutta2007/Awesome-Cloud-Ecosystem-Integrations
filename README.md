@@ -10,7 +10,7 @@
 
 
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 [![GitHub_Stars](https://shields.io)](https://github.com)
 
@@ -20,7 +20,7 @@
 
 [![License: MIT](https://shields.io)](LICENSE)
 
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 
 
@@ -178,13 +178,18 @@ Below is a detailed comparison of commercial Cloud Ecosystem Integration platfor
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=n8n-io/n8n,airbytehq/airbyte,debezium/debezium,dlt-hub/dlt,activepieces/activepieces&type=Date)](https://star-history.com/#n8n-io/n8n&airbytehq/airbyte&debezium/debezium&dlt-hub/dlt&activepieces/activepieces&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Ecosystem-Integrations&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Ecosystem-Integrations&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Ecosystem Integrations**, **ELT/CDC pipelines**, and **iPaaS automation tools** useful, please consider giving the repository a ⭐ **Star** on GitHub!
+Thank you for exploring **Awesome Cloud Ecosystem Integrations**! 🙏 If you find this curated directory helpful, please consider:
+
+- ⭐ **Starring** the repository on GitHub
+- 🍴 **Forking** and contributing new platforms or open-source connectors
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
